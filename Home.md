@@ -1,1 +1,1 @@
-![](https://www.deviantart.com/ccalcium/art/Imgur-906840674?ga_submit_new=10%3A1644716742)
+![](https://github.com/jfUPB/sc202210u1e1-Calcium-Carbonate/blob/master/Just.jpeg?raw=true)
