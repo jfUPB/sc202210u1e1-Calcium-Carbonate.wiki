@@ -1,1 +1,1 @@
-![imagen](https://imgur.com/a/UkEOPYq)
+![](https://www.deviantart.com/ccalcium/art/Imgur-906840674?ga_submit_new=10%3A1644716742)
